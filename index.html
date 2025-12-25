@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>TaskFlow | Personal Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app-container">
+    <h1 class="app-title">📝 TaskFlow</h1>
+    <p class="tagline">Organize your tasks. Boost your productivity.</p>
+
+    <div class="task-form">
+        <input type="text" id="title" placeholder="Task title">
+        <input type="date" id="dueDate">
+
+        <select id="priority">
+            <option value="High">High</option>
+            <option value="Medium">Medium</option>
+            <option value="Low">Low</option>
+        </select>
+
+        <button onclick="addTask()">➕ Add Task</button>
+    </div>
+
+    <ul id="taskList" class="task-list"></ul>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
